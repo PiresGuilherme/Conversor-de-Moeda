@@ -34,5 +34,8 @@ Execução pro projeto:
 Instale dependencias:
     npm install 
 
+Compile o código
+    npm run build
+
 Inicie o servidor:
     npm run start
