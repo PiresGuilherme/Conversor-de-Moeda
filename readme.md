@@ -34,6 +34,9 @@ Execução pro projeto:
 Instale dependencias:
     npm install 
 
+Verifique a qualidade do código (Lint):
+npm run lint
+
 Compile o código
     npm run build
 

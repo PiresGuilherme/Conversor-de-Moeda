@@ -27,9 +27,9 @@ export class convertServices {
 
 
         if (cache[`${from}-${to}`]) {
-            const now = Date.now();
-            const rate = cache[`${from}-${to}`].rate;
-            const timeStamp = cache[`${from}-${to}`].timestamp;
+            const now = Date.now()
+            const rate = cache[`${from}-${to}`].rate
+            const timeStamp = cache[`${from}-${to}`].timestamp
             if (now - timeStamp < cacheTime) {
                 return {
                     convertedValue: value * rate,
@@ -63,7 +63,7 @@ export class convertServices {
             }
 
         } catch (error) {
-            throw new Error('Erro na API externa.')
+            throw new Error('Erro na API externa.', { cause: error })
         }
 
     }
